@@ -65,10 +65,10 @@ export const minutes: Minute[] = [
     coverAlt:
       "Side view of the face showing how the nose and middle ear connect through the Eustachian tube.",
     paragraphs: [
-      "The middle ear is a tiny room behind the eardrum. The Eustachian tube is the hallway that connects that room to the back of the nose. When a cold or allergies swell the lining, the hallway cannot open, pressure drops, fluid can collect, and the ear feels full, pops, crackles, or hurts.",
+      "Behind the eardrum sits a small air-filled space, the middle ear. The Eustachian tube is the hallway that connects that room to the back of the nose. When a cold or allergies swell the lining, the hallway cannot open, pressure drops, fluid can collect, and the ear feels full, pops, crackles, or hurts.",
       "That is often a pressure-and-drainage problem, not a bacterial infection. Antibiotics do not open the tube or treat a virus. Looking at the eardrum is how we tell the difference. Ear pain is a symptom — not a diagnosis.",
       "Swallow, yawn, chew gum, treat known allergies as directed, use pain relievers as directed, and give the swelling time. Get examined for severe or worsening pain, fever, fluid or pus draining from the ear, hearing loss that lasts, repeated episodes, dizziness, a severe headache, or swelling behind the ear.",
-    ],
+      "Sources: American Academy of Otolaryngology–Head and Neck Surgery patient information on ear pressure; CDC antibiotic-use guidance."],
     image: "/images/minutes-eustachian.png",
     imageAlt:
       "Infographic: the nose and middle ear share a Eustachian tube. A cold can block that hallway, causing pressure and muffled hearing. Antibiotics are not automatic.",
@@ -85,7 +85,7 @@ export const minutes: Minute[] = [
       "We often do not find a single injury or disease that explains it. Muscle spasm is a common reason the back hurts. True nerve compression — disc, bony narrowing, or deep gluteal muscles irritating the sciatic nerve — is less common than people think, and it is not the cause of all low back pain.",
       "What actually helps: stay active as you are able. Avoid bed rest. Heat for comfort. Exercise if it lasts more than a few weeks. NSAIDs at the lowest dose for the shortest time may help; acetaminophen alone usually does not. Opioids are generally not recommended.",
       "For typical back pain without red flags, early X-ray, CT, or MRI usually does not help and can lead to extra worry or treatment. Get seen now for loss of bladder or bowel control, numbness in the groin or inner thighs, new weakness in both legs, fever, cancer history or unexplained weight loss, a major injury, back pain with belly pain or a pulsing abdomen, severe night pain, or IV drug use with new back pain. See your clinician if pain is severe, not improving after a few weeks, or a red flag appears.",
-    ],
+      "Sources: Qaseem A et al., Ann Intern Med. 2017 (American College of Physicians low back pain guideline); ACR Appropriateness Criteria for low back pain imaging."],
     image: "/images/minutes-low-back.png",
     imageAlt:
       "Infographic: most low back pain is non-specific and improves in a few weeks. Sciatica can come from a disc, bony narrowing, or deep gluteal compression. Red flags need care now. Stay active. Imaging is usually not needed.",
@@ -104,7 +104,7 @@ export const minutes: Minute[] = [
       "You do not have to chase a normal temperature. Treat discomfort. Acetaminophen or ibuprofen can help comfort; the number may only drop a few degrees and can rise again when the medicine wears off. Fever medicine does not reliably prevent febrile seizures. Routine fever suppression has not been shown to shorten common respiratory illnesses.",
       "Fluids, light clothing, rest, and weight-based dosing. Do not give aspirin to children or teens with a viral illness. Avoid ice baths and alcohol rubs.",
       "Get medical help for any fever in a baby under 3 months, trouble breathing, a stiff neck, a purple or non-blanching rash, severe dehydration, confusion or hard to wake, a first seizure or one lasting 5 minutes, looking very ill, heat exposure, or fever repeatedly above 104°F / 40°C.",
-    ],
+      "Sources: American Academy of Pediatrics fever guidance; Seattle Children’s patient education; NICE fever guidance."],
     image: "/images/minutes-fever.png",
     imageAlt:
       "Infographic: fever is a controlled immune response. The hypothalamus raises the set point. Treat discomfort, not just the number. Get help for infants under 3 months and other red flags.",
@@ -124,7 +124,7 @@ export const minutes: Minute[] = [
       "Acute bronchitis is a short-term inflammation of the breathing tubes, almost always viral. Cough with or without phlegm, often after a cold, chest may feel rattly — and vital signs are usually normal. It gets better on its own. Pneumonia is infection deep in the air sacs of the lung. That can be more serious. Fever, a fast heart rate, fast or hard breathing, chest pain with a breath, feeling very unwell, or a chest X-ray showing it are the clues that point that way.",
       "Noisy cough plus colored mucus is not pneumonia and is not a reason for antibiotics by itself. What actually matters is how you feel and your vital signs.",
       "Get seen for fever of 100.4°F / 38°C or higher or shaking chills, shortness of breath or fast hard breathing, chest pain when breathing, coughing up blood, a cough lasting more than 3 weeks or getting worse, or if you are over 65, pregnant, or have a heart, lung, or immune condition.",
-    ],
+      "Sources: CDC antibiotic-use guidance; American Academy of Family Physicians acute bronchitis guidance."],
     image: "/images/minutes-cough.png",
     imageAlt:
       "Infographic: loud cough and colored mucus are not always bacterial. Three mucus myths, bronchitis versus pneumonia, warning signs, and when to seek care.",
@@ -142,7 +142,7 @@ export const minutes: Minute[] = [
       "Muscle has a richer blood supply and often heals faster. Tendons and ligaments are dense collagen with limited blood flow, so the same “stretch or tear” takes longer. Healing is cleanup, then a weak disorganized patch, then weeks to months of remodeling while load lines the fibers back up. Pain can ease before full strength is back. That is why it still gives out if you jump back in too soon.",
       "What actually helps: protect it briefly, compress and elevate for swelling, ice 15–20 minutes for pain, then gentle motion and progressive loading. Sleep, eat, skip nicotine. Ibuprofen or naproxen can help pain and swelling. Acetaminophen often helps pain about as well. They are a pain tool, not a healing shortcut — lowest effective dose, shortest time, if they are safe for you.",
       "Get checked for deformity, numbness, major weakness, inability to bear weight, a pop with lost function, or an injury that is worsening or not improving.",
-    ],
+      "Sources: AAOS OrthoInfo (sprains and strains); Hospital for Special Surgery patient education."],
     image: "/images/minutes-sprain.png",
     imageAlt:
       "Infographic: sprain versus strain. Muscle strain, tendon strain, and ligament sprain, why collagen healing takes weeks, what actually helps, and red flags that need an exam.",
@@ -168,7 +168,7 @@ export const minutes: Minute[] = [
       "Most of the time the DNA damage is repaired. Sometimes the cell dies. Very rarely a repair mistake remains and may contribute to cancer years later. Children and younger adults have more years ahead. Women have a somewhat higher risk for some radiation-linked cancers. Typical dose in perspective: a chest X-ray is about a few days of natural background. A head CT is months. An abdomen and pelvis CT can be a few years of background in one sitting.",
       "“Just to look” can backfire. Radiation adds up. Harmless spots trigger more tests. We find things that never would have caused harm. A clean scan does not rule out every future problem, and whole-body CT screening is not recommended for healthy people without symptoms.",
       "The best scan is the one that changes care. Scan when the answer could change diagnosis or treatment. Pause when it will not. Ask for ultrasound or MRI when they can answer the question without ionizing radiation. Right test, right patient, lowest reasonable dose. If the benefit outweighs the small risk, CT is often absolutely worth it.",
-    ],
+      "Sources: U.S. FDA medical X-ray imaging; ACR Appropriateness Criteria. Dose comparisons are typical teaching ranges, not your scan."],
     image: "/images/minutes-ct.png",
     imageAlt:
       "Infographic: why we don’t CT everyone. What a CT does, ionizing radiation and DNA, dose in perspective, who needs extra care, why scanning just to look can backfire, and when CT is worth it.",
@@ -186,7 +186,7 @@ export const minutes: Minute[] = [
       "There are degrees of severity. Some people are caught early and turn around with treatment. Septic shock is the far end: blood pressure stays dangerously low even after fluids, and circulation and organs fail. Almost any infection can lead here — bacterial, viral, fungal, or parasitic. You cannot diagnose it from a phone. You can notice when someone with an infection is getting worse in a way that is not ordinary — and that change can happen fast.",
       "What you may notice: confusion or hard to wake, fast or difficult breathing, a very fast heart rate, fever or shivering — or feeling very cold — clammy, pale, blue, or mottled skin, very little urine, extreme pain, or looking seriously unwell.",
       "If an infection is getting worse and the person is confused, struggling to breathe, unusually sleepy, or looks seriously ill: seek emergency care now. Early recognition, antibiotics when indicated, fluids, source control, and organ support save lives. Do not wait it out overnight if that picture is unfolding.",
-    ],
+      "Sources: Singer M et al., JAMA. 2016 (Sepsis-3); Surviving Sepsis Campaign, Evans et al. 2021; CDC sepsis."],
     image: "/images/minutes-sepsis.png",
     imageAlt:
       "Infographic: sepsis is when the body’s defenses turn destructive. Local infection can become a body-wide emergency. Confusion, fast breathing, low urine, mottled skin, or looking seriously ill means seek emergency care now.",
@@ -205,7 +205,7 @@ export const minutes: Minute[] = [
       "This is not a reason to skip antibiotics when you actually need them. Bacterial pneumonia, a kidney infection, strep throat that has been confirmed, cellulitis, an abscess, sepsis — those are the cases where the drug is doing real work. Take them exactly as prescribed. Do not stop early because you feel better, and do not stretch a short course into a long one. How long you take them is a medical decision, not a feeling.",
       "What actually helps: do not pressure for antibiotics when the diagnosis is a virus. Do not share or save leftovers. Vaccines, hand hygiene, and treating true bacterial infections promptly all reduce the problem. Watery diarrhea, fever, or severe belly pain during or after a course can be C. diff — call; do not treat that with leftover antibiotics.",
       "Get seen for fever with shaking chills, a rapidly spreading red area or streaking, a wound that is getting worse, burning urination with back pain or vomiting, a stiff neck, confusion, or looking seriously unwell. Those are not “wait and see if the leftover pills work” problems.",
-    ],
+      "Sources: CDC antibiotic resistance and antibiotic-use guidance."],
     image: "/images/minutes-resistance.png",
     imageAlt:
       "Infographic: antibiotic resistance. Bacteria become resistant, not your body. How resistance is selected, what changes inside the bacterium, how genes travel, why first-line drugs can fail, the one-health loop, and how we slow it down.",
@@ -226,7 +226,7 @@ export const minutes: Minute[] = [
       "2. If it is bacterial, we have to infer what kind. Strep is not E. coli is not MRSA is not an atypical pneumonia. The leftover amoxicillin in the cabinet was chosen for a different bug, in a different place, on a different day.",
       "3. That bug has to actually be susceptible to the drug you are considering. Coverage, resistance, and whether the drug even reaches the infection all matter. A pill that stays in the gut will not treat a kidney. Some drugs never treat pneumonia, no matter what the bottle says.",
       "That is why leftover antibiotics are a bad plan even when you mean well. Get examined when you need one. Here is the simple version of how these medicines actually work.",
-    ],
+      "Sources: CDC antibiotic use. The mechanism groups are standard pharmacology teaching, not a prescribing guide."],
     image: "/images/minutes-abx-how.png",
     imageAlt:
       "Infographic: how antibiotics stop bacteria. Some kill, some hold growth so the immune system can finish the job. Five attack points — cell wall, protein factory, DNA/RNA blueprint, folate recipe, and membrane — plus why they do not treat viruses and how resistance wins in the germs, not in you.",
@@ -284,7 +284,7 @@ export const minutes: Minute[] = [
     paragraphs: [
       "The abdomen has a thin, slippery lining called the peritoneum. One layer coats the inner wall. The other wraps the organs. Between them is a tiny space with just enough fluid for everything to glide. Peritonitis is inflammation of that lining. It can stay next to one angry organ, or it can spread across the whole cavity.",
       "It usually starts local. An organ gets inflamed — appendix, gallbladder, a diverticulum, a stomach ulcer. The nearby peritoneum reacts. If something leaks or ruptures, acid, bile, pus, bacteria, or stool hit a space that was never meant to see them. Inflammation then spreads. See below for a visual on how this looks...",
-    ],
+      "Sources: Mayo Clinic patient education; American Society of Colon and Rectal Surgeons; Merck Manual; World Society of Emergency Surgery guidance."],
     image: "/images/minutes-peritonitis.png",
     imageAlt:
       "Infographic: what is peritonitis. The peritoneum, how a local problem spreads, four common examples, localized versus generalized, exam clues, how it is found, treat the source, and when to seek emergency care.",
@@ -305,7 +305,7 @@ export const minutes: Minute[] = [
       "Everyone has a personal limit for how much fat they can store safely under the skin. Genetics set most of that capacity. Some people can keep expanding that tank for a long time. Others overflow after a modest extra ten pounds.",
       "Fat under the skin, around the organs, and inside organs can increase together. Type 2 diabetes can develop when insulin production can no longer meet the body’s needs.",
       "This is not type 1. Type 1 is an autoimmune failure to make insulin. Different disease.",
-    ],
+      "Sources: Taylor R, Holman RR. Clin Sci (Lond). 2015;128:405–410 (personal fat threshold). Educational model, not a diagnosis."],
   },
   {
     slug: "afib",
@@ -322,12 +322,12 @@ export const minutes: Minute[] = [
       "What you might feel: a fluttering or racing heart, fatigue, shortness of breath, dizziness, or chest discomfort. Some people feel nothing. Silent AFib can still raise stroke risk. It is more common with older age, high blood pressure, obesity, diabetes, heart disease, sleep apnea, heavy alcohol use, and a family history.",
       "Treatment has three jobs: prevent stroke (anticoagulants when your risk warrants them), control the rate if it is too fast, and manage the rhythm — medicines, a controlled electrical reset called cardioversion, or ablation in selected cases. Blood pressure, weight, activity, alcohol, and sleep apnea are the levers that actually help.",
       "Get checked for a new irregular or racing heartbeat. Call 911 for stroke signs (face drooping, arm weakness, speech difficulty), severe chest pain, fainting, or severe trouble breathing.",
-    ],
+      "Sources: 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation (Joglar et al., Circulation. 2024); American Heart Association."],
     image: "/images/minutes-afib.png",
     imageAlt:
       "Infographic: what is atrial fibrillation. Normal rhythm versus AFib, why AFib can cause a stroke from a clot in the left atrial appendage, symptoms, who is more likely to get it, three treatment goals, and when to call 911.",
     imageCredit:
-      "Based on the supplied OpenEvidence summary; cross-checked with the American Heart Association. General education — follow your own clinician’s treatment plan.",
+      "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation; American Heart Association. General education — follow your own clinician’s treatment plan.",
     videoId: "tPqs4xKPG3A",
     videoTitle: "Atrial Fibrillation Anatomy, ECG and Stroke, Animation.",
     videoCredit: "Alila Medical Media",
@@ -349,7 +349,7 @@ export const minutes: Minute[] = [
       "Go to the ER or urgent care for trouble breathing or shortness of breath, chest pain, confusion, severe weakness, or being hard to wake, vomiting that will not stop or an inability to keep fluids down, signs of dehydration (very little urination, dizziness, extreme thirst), a severe or worsening headache, coughing up blood, or severe sinus pain, facial swelling, or ear drainage.",
       "Follow up if you are getting worse instead of better after 3–5 days, a fever higher than 101.5°F (38.6°C) lasts more than 3–4 days or comes back after improving, or symptoms last longer than expected — especially past 2–3 weeks. If you are not improving, see your primary care clinician in about 5–7 days.",
       "Protect other people. Wash your hands. Cover coughs and sneezes. Limit close contact while you are sick. Throw away used tissues. Stay home if you have a fever, and until you are feeling better.",
-    ],
+      "Sources: CDC common cold. Honey for cough only in children older than 1 year (American Academy of Pediatrics)."],
     image: "/images/minutes-uri.png",
     imageAlt:
       "Infographic: upper respiratory infection emergency department discharge instructions. Viral illness, symptom timeline, supportive care, when to go back to the ER, follow-up, and how to protect others.",
